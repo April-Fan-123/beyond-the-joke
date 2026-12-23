@@ -1,0 +1,3 @@
+import type {Metadata} from 'next';import './globals.css';import {LanguageProvider} from '@/components/LanguageProvider';import Header from '@/components/Header';
+export const metadata:Metadata={title:'Beyond the Joke — Understand the joke. Discover the culture.',description:'Decode memes, slang and internet humor across languages and cultures.'};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body><LanguageProvider><div className="site-shell"><Header/>{children}<footer className="footer"><b>beyond<span>.</span>the joke</b><p>Humor has no borders. Context makes the connection.</p><small>© 2026 Beyond the Joke · Built for curious internet people.</small></footer></div></LanguageProvider></body></html>}
